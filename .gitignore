@@ -1,0 +1,4 @@
+/target
+/.omp-sessions
+# Releases go on the GitHub Releases page, and the original MiniBin is not ours to publish.
+/*.exe

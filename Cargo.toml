@@ -1,0 +1,23 @@
+[package]
+name = "traytrash"
+version = "1.2.0"
+edition = "2021"
+description = "A tiny recycle bin for the Windows system tray"
+license = "MIT"
+build = "build.rs"
+
+[[bin]]
+name = "TrayTrash"
+path = "src/main.rs"
+test = false
+bench = false
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
