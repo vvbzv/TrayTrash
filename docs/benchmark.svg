@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 372" font-family="Segoe UI, system-ui, sans-serif" font-size="14" role="img" aria-label="Idle usage, MiniBin 6.6 against TrayTrash 1.2. Memory 2,100 KB against 180 KB. Reserved memory 2,800 KB against 2,096 KB. CPU time per minute 143 ms against 20 ms.">
+  <rect width="720" height="372" rx="12" fill="#111C28"/>
+  <text x="28" y="38" fill="#fff" font-size="18" font-weight="600">Usage at idle (shorter is better)</text>
+
+  <g fill="#fff" font-weight="600">
+    <text x="28" y="80">Memory in use</text>
+    <text x="28" y="174">Reserved memory (commit)</text>
+    <text x="28" y="268">CPU time per minute</text>
+  </g>
+  <g fill="#B8C4D0">
+    <text x="28" y="106">MiniBin 6.6</text>
+    <text x="28" y="134">TrayTrash 1.2</text>
+    <text x="28" y="200">MiniBin 6.6</text>
+    <text x="28" y="228">TrayTrash 1.2</text>
+    <text x="28" y="294">MiniBin 6.6</text>
+    <text x="28" y="322">TrayTrash 1.2</text>
+  </g>
+  <g fill="#7D8B99">
+    <rect x="140" y="92" width="440" height="20" rx="4"/>
+    <rect x="140" y="186" width="440" height="20" rx="4"/>
+    <rect x="140" y="280" width="440" height="20" rx="4"/>
+  </g>
+  <g fill="#4CC2FF">
+    <rect x="140" y="120" width="38" height="20" rx="4"/>
+    <rect x="140" y="214" width="329" height="20" rx="4"/>
+    <rect x="140" y="308" width="62" height="20" rx="4"/>
+  </g>
+  <g fill="#fff">
+    <text x="590" y="107">2,100 KB</text>
+    <text x="188" y="135">180 KB</text>
+    <text x="590" y="201">2,800 KB</text>
+    <text x="479" y="229">2,096 KB</text>
+    <text x="590" y="295">143 ms</text>
+    <text x="212" y="323">20 ms</text>
+  </g>
+  <text x="28" y="354" fill="#B8C4D0" font-size="12">Median of 3 rounds, both running side by side. Windows 11 Pro, Intel Core i5-8500T.</text>
+</svg>

@@ -15,6 +15,24 @@
 - Follows the light or dark taskbar, or uses your own `.ico` files
 - Can start with Windows
 
+## Memory and CPU use
+
+<img src="docs/benchmark.svg" width="720" alt="Bar chart of idle usage: MiniBin 6.6 against TrayTrash 1.2">
+
+| At idle (median) | MiniBin 6.6 | TrayTrash 1.2 |
+|---|---:|---:|
+| Memory in use (private working set) | 2,100 KB | 180 KB |
+| Reserved memory (commit) | 2,800 KB | 2,096 KB |
+| CPU time per minute | 143 ms | 20 ms |
+
+Both programs ran side by side with an empty recycle bin and their default settings, checking it
+every second. In each of 3 rounds they were left alone for 30 seconds, then measured for 90
+seconds. Your numbers will differ, for example with programs that add themselves to every process.
+
+"Memory in use" is what Task Manager shows. TrayTrash keeps it low partly by handing unused memory
+back to Windows about every 30 seconds; using the menu raises it for a moment. That does not lower
+reserved memory, so the difference there is smaller.
+
 ## Install
 
 Download `TrayTrash-Setup.exe` from the
